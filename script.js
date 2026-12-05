@@ -108,25 +108,32 @@ var MATERIAS=[
      data   -> 'ANO-MÊS-DIA', ex.: '2026-12-05'
      tipo   -> 'festa' (bolinha verde) ou 'after' (bolinha branca)
      nome   -> nome do evento
-     local  -> local · cidade
-     prod   -> produtora
-     lineup -> atrações, ex.: ['DJ 1','DJ 2'] (use ['A anunciar'] se não tiver)
+     local  -> (opcional) local · cidade — sem ele aparece "Local a confirmar"
+     prod   -> (opcional) produtora
+     lineup -> (opcional) atrações, ex.: ['DJ 1','DJ 2'] — sem ele aparece "A anunciar"
      extra  -> (opcional) informação curta ao lado da etiqueta, ex.: '27/12 a 01/01'
-     link   -> perfil da festa no Instagram (abre no botão "Detalhes")
+     link   -> (opcional) perfil da festa no Instagram (abre no botão "Detalhes")
+   Só data, tipo e nome são obrigatórios.
    --------------------------------------------------------------------- */
 var EVENTOS=[
-  {data:'2026-11-22',tipo:'festa',nome:'Esquenta Luau',local:'Sunset Sport Club, Jardim São Cristóvão · São Luís',prod:'O Jordan Salva · JE Prods',lineup:['A anunciar'],extra:'4 copões = Luau Sunrise free',link:'https://www.instagram.com/ojordansalva/'},
-  {data:'2026-11-28',tipo:'festa',nome:'Luau Sunrise',local:'Guarapiranguinha',prod:'JE Prods · O Jordan Salva',lineup:['Igor Coelho'],extra:'Ingresso + translado',link:'https://www.instagram.com/ojordansalva/'},
-  {data:'2026-11-28',tipo:'festa',nome:'Low Profile',local:'O Tucano · São Luís',prod:'Saint Louis',lineup:['A anunciar'],link:'https://www.instagram.com/saintlouislz/'},
-  {data:'2026-12-12',tipo:'festa',nome:'Olympus',local:'Red Club · São Luís',prod:'RD Produções · YN Produções',lineup:['A anunciar'],link:'https://www.instagram.com/redclub_hall/'},
-  {data:'2026-12-04',tipo:'festa',nome:'Prévia Eternity',local:'Tucano Gastrobar · São Luís',prod:'Braba Prod · Detroit Vibes',lineup:['Pittelli','Mais nomes em breve'],extra:'Só convidados',link:'https://www.instagram.com/brabaprod_/'},
-  {data:'2026-12-05',tipo:'festa',nome:'E.T.E.R.N.I.T.Y 2K26',local:'Palazzo Eventos · São Luís',prod:'Braba Prod',lineup:['GIU','Bruno Be'],link:'https://www.instagram.com/brabaprod_/'},
-  {data:'2026-12-06',tipo:'after',nome:'After Eternity',local:'Área externa do Palazzo Eventos · São Luís',prod:'Braba Prod',lineup:['A anunciar'],extra:'A partir das 7h',link:'https://www.instagram.com/brabaprod_/'},
-  {data:'2026-12-07',tipo:'festa',nome:'Sounds SLZ 2K26',local:'CH Eventos (antigo Terraço 77) · São Luís',prod:'4Mãos',lineup:['Dubdogz','Syon Trio','Volkoder'],link:'https://www.instagram.com/soundslz/'},
+  {data:'2026-12-05',tipo:'festa',nome:'E.T.E.R.N.I.T.Y 2K26',local:'Palazzo Eventos · São Luís',prod:'Braba Prod',lineup:['GIU','Bruno Be','Pittelli','Amanda Tavares'],link:'https://www.instagram.com/brabaprod_/'},
+  {data:'2026-12-06',tipo:'after',nome:'After Eternity',local:'Área externa do Palazzo Eventos · São Luís',prod:'Techground',lineup:['Luv+'],extra:'A partir das 7h',link:'https://www.instagram.com/techgroundbr/'},
+  {data:'2026-12-07',tipo:'festa',nome:'Sounds SLZ 2K26',local:'CH Eventos (antigo Terraço 77) · São Luís',prod:'4Mãos',lineup:['Dubdogz','Syon Trio','Volkoder','Blémmes'],link:'https://www.instagram.com/soundslz/'},
+  {data:'2026-12-08',tipo:'after',nome:'After Sounds'},
+  {data:'2026-12-08',tipo:'after',nome:'After Horizon',link:'https://www.instagram.com/afterhoursslz/'},
   {data:'2026-12-12',tipo:'festa',nome:'Black Box 9 anos',local:'Planeta · Imperatriz',prod:'Black Box',lineup:['Felipe Gordon','Mais nomes em breve'],link:'https://www.instagram.com/blackboxmsc/'},
-  {data:'2026-12-18',tipo:'festa',nome:'Luau Sessions',local:'Cozinha Massari · São Luís',prod:'Triplice · Piquet Produções',lineup:['A anunciar'],extra:'Save the date',link:'https://www.instagram.com/tripliceprod/'},
-  {data:'2026-12-27',tipo:'festa',nome:'Réveillon Duna',local:'Villa Cocar, Arpoador · Tutóia',prod:'Aldeia Zen Camp · F3',lineup:['Curol','Mose'],extra:'27/12 a 01/01',link:'https://www.instagram.com/reveillon.duna/'},
-  {data:'2026-12-28',tipo:'festa',nome:'Sands of Kismet',local:'Villa Cocar · Tutóia',prod:'Réveillon Duna',lineup:['Anna'],link:'https://www.instagram.com/sandsofkismet/'}
+  {data:'2026-12-12',tipo:'festa',nome:'Olympus',local:'Red Club · São Luís',prod:'RD Produções · YN Produções',link:'https://www.instagram.com/redclub_hall/'},
+  {data:'2026-12-18',tipo:'festa',nome:'Luau Sessions',local:'Cozinha Massari · São Luís',prod:'Triplice · Piquet Produções',lineup:['Evokings'],link:'https://www.instagram.com/tripliceprod/'},
+  {data:'2026-12-19',tipo:'festa',nome:'Connection Beach',prod:'Connection Crew',lineup:['VIKKO','Gildsk','SouL Rider','Overblack','Lago','Diff','Lycantropia','Adryan'],link:'https://www.instagram.com/connectioncreew/'},
+  {data:'2026-12-24',tipo:'after',nome:'After Christmas',prod:'Frequency',link:'https://www.instagram.com/frequencyslz/'},
+  {data:'2026-12-24',tipo:'festa',nome:'Desmanche Nº2',local:'Pedra de Sal · São Luís',prod:'Desmanche',link:'https://www.instagram.com/desmanche.inc/'},
+  {data:'2026-12-27',tipo:'festa',nome:'Réveillon Duna',local:'Villa Cocar, Arpoador · Tutóia',prod:'Aldeia Zen Camp · F3',lineup:['Curol','Mose','Anna'],extra:'27/12 a 01/01',link:'https://www.instagram.com/reveillon.duna/'},
+  {data:'2026-12-30',tipo:'festa',nome:'Areal Pré-Réveillon',local:'Atins · MA',prod:'Areal',lineup:['Gabss','Jorge Choairy','Alesso (BR)','JuJu Bitaju'],link:'https://www.instagram.com/arealreveillon/'},
+  {data:'2026-12-31',tipo:'festa',nome:'Réveillon Massari',local:'Cozinha Massari · São Luís',prod:'Saint Louis',lineup:['Wendy','Cahio'],link:'https://www.instagram.com/saintlouislz/'},
+  {data:'2026-12-31',tipo:'festa',nome:'Réveillon Atins',local:'Atins · MA',lineup:['Puka','Ericka Braga','Leticia Mello','Jorge Choairy'],extra:'Vários dias',link:'https://www.instagram.com/reveillonatins/'},
+  {data:'2026-12-31',tipo:'festa',nome:'Réveillon Charme Atins',local:'Atins · MA',lineup:['DJ Memê','Chemical Surf','Baskhar','Liu','Rooftime','Blémmes'],extra:'Vários dias',link:'https://www.instagram.com/poisbemcheguei_/'},
+  {data:'2026-12-31',tipo:'festa',nome:'Réveillon Aurora',lineup:['Blazy','Carola','Thedtry','Ana','Habibe','VIKKO'],extra:'Vários dias',link:'https://www.instagram.com/aurorareveillon/'},
+  {data:'2026-12-31',tipo:'festa',nome:'Areal Réveillon',local:'Atins · MA',prod:'Areal',lineup:['Gabss','NoCapz'],extra:'Vários dias',link:'https://www.instagram.com/arealreveillon/'},
 ];
 
 /* ---------------------------------------------------------------------
@@ -355,8 +362,8 @@ window.addEventListener('load', function(){                        // espera a p
         '<div class="date"><b>'+String(dt.getDate()).padStart(2,'0')+'</b><span>'+CURTO[dt.getMonth()]+'</span></div>'+          // dia e mês
         '<div><span class="chip'+(e.tipo==='after'?'':' lime')+'">'+(e.tipo==='after'?'After':'Festa')+'</span>'+                 // etiqueta Festa/After
         (e.extra?' <span class="mono">'+e.extra+'</span>':'')+                                                                      // informação extra
-        '<h4>'+e.nome+'</h4><div class="meta">'+e.local+' · '+e.prod+'</div>'+                                                     // nome, local e produtora
-        '<div class="who">'+e.lineup.map(function(n){return '<span class="chip">'+n+'</span>'}).join('')+'</div></div>'+            // line-up
+        '<h4>'+e.nome+'</h4><div class="meta">'+[e.local||'Local a confirmar',e.prod].filter(Boolean).join(' · ')+'</div>'+                                                     // nome, local e produtora
+        '<div class="who">'+(e.lineup&&e.lineup.length?e.lineup:['A anunciar']).map(function(n){return '<span class="chip">'+n+'</span>'}).join('')+'</div></div>'+            // line-up
         (e.link?'<a class="btn icon cta" href="'+e.link+'" target="_blank" rel="noopener" title="Abrir o perfil da festa no Instagram">Detalhes &#8599;</a>':'')+ // botão para o perfil da festa
         '</article>';
     }).join('');
