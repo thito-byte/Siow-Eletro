@@ -72,6 +72,8 @@ var MATERIAS=[
      prod   -> (opcional) produtora
      lineup -> (opcional) atrações, ex.: ['DJ 1','DJ 2'] — sem ele aparece "A anunciar"
      extra  -> (opcional) informação curta ao lado da etiqueta, ex.: '27/12 a 01/01'
+     ate    -> (opcional) último dia, para eventos de vários dias, ex.: '2027-01-01'
+               (o evento fica na agenda até esse dia; sem ele, sai no dia seguinte à data)
      link   -> (opcional) perfil da festa no Instagram (abre no botão "Detalhes")
    Só data, tipo e nome são obrigatórios.
    --------------------------------------------------------------------- */
@@ -80,7 +82,7 @@ var EVENTOS=[
   {data:'2026-12-19',tipo:'festa',nome:'Connection Beach',prod:'Connection Crew',lineup:['VIKKO','Gildsk','SouL Rider','Overblack','Lago','Diff','Lycantropia','Adryan'],link:'https://www.instagram.com/connectioncreew/'},
   {data:'2026-12-24',tipo:'after',nome:'After Christmas',prod:'Frequency',link:'https://www.instagram.com/frequencyslz/'},
   {data:'2026-12-24',tipo:'festa',nome:'Desmanche Nº2',local:'Pedra de Sal · São Luís',prod:'Desmanche',link:'https://www.instagram.com/desmanche.inc/'},
-  {data:'2026-12-27',tipo:'festa',nome:'Réveillon Duna',local:'Villa Cocar, Arpoador · Tutóia',prod:'Aldeia Zen Camp · F3',lineup:['Curol','Mose','Anna'],extra:'27/12 a 01/01',link:'https://www.instagram.com/reveillon.duna/'},
+  {data:'2026-12-27',ate:'2027-01-01',tipo:'festa',nome:'Réveillon Duna',local:'Villa Cocar, Arpoador · Tutóia',prod:'Aldeia Zen Camp · F3',lineup:['Curol','Mose','Anna'],extra:'27/12 a 01/01',link:'https://www.instagram.com/reveillon.duna/'},
   {data:'2026-12-30',tipo:'festa',nome:'Areal Pré-Réveillon',local:'Atins · MA',prod:'Areal',lineup:['Gabss','Jorge Choairy','Alesso (BR)','JuJu Bitaju'],link:'https://www.instagram.com/arealreveillon/'},
   {data:'2026-12-31',tipo:'festa',nome:'Réveillon Massari',local:'Cozinha Massari · São Luís',prod:'Saint Louis',lineup:['Wendy','Cahio'],link:'https://www.instagram.com/saintlouislz/'},
   {data:'2026-12-31',tipo:'festa',nome:'Réveillon Atins',local:'Atins · MA',lineup:['Puka','Ericka Braga','Leticia Mello','Jorge Choairy'],extra:'Vários dias',link:'https://www.instagram.com/reveillonatins/'},
@@ -272,7 +274,7 @@ window.addEventListener('load', function(){                        // espera a p
   /* eventos que aparecem: só de hoje em diante, do filtro escolhido, em ordem de data */
   function visiveis(){
     return EVENTOS
-      .filter(function(e){return d(e.data)>=hoje&&(filtro==='todos'||e.tipo===filtro)}) // eventos passados somem sozinhos
+      .filter(function(e){return d(e.ate||e.data)>=hoje&&(filtro==='todos'||e.tipo===filtro)}) // eventos passados somem sozinhos (os de vários dias, só depois do último dia)
       .sort(function(a,b){return a.data<b.data?-1:1});             // mais próximo primeiro
   }
 
@@ -603,4 +605,13 @@ window.addEventListener('load', function(){                        // espera a p
   build();                                                         // monta a cena
   window.addEventListener('resize',build);                         // remonta ao girar o celular / redimensionar
   requestAnimationFrame(frame);                                    // começa a animação
+})();
+
+
+/* ---------------------------------------------------------------------
+   RODAPÉ: ano do © sempre atualizado sozinho
+   --------------------------------------------------------------------- */
+(function(){
+  var a=document.getElementById('ano');                            // o número do ano no rodapé
+  if(a) a.textContent=new Date().getFullYear();                    // troca pelo ano atual
 })();

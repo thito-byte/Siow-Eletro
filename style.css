@@ -370,7 +370,7 @@ footer{border-top:4px solid var(--lime);padding:56px 0 40px}
   .mat-box{display:block;border-radius:0;border:0;overflow-y:auto;max-height:100vh}  /* foto em cima, texto embaixo, rola tudo junto */
   .mat-foto img{height:auto;aspect-ratio:4/5;max-height:64vh;object-position:center 30%}
   .mat-scroll{max-height:none;overflow:visible}
-  .mat-fechar{position:fixed}                                          /* X sempre visível ao rolar */
+  .mat-fechar{position:fixed;background:#0a0a0a;border-color:var(--lime);color:var(--lime);box-shadow:0 0 0 4px rgba(0,0,0,.55)} /* X sempre visível ao rolar, destacado da arte da foto */
 }
 
 /* Até 700px (celular): logo menor e só ícones no topo */
