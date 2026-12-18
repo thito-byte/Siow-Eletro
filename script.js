@@ -89,7 +89,7 @@ var EVENTOS=[
   {data:'2026-12-31',tipo:'festa',nome:'Areal Réveillon',local:'Atins · MA',prod:'Areal',lineup:['Gabss','NoCapz'],extra:'Vários dias',link:'https://www.instagram.com/arealreveillon/'},
   {data:'2026-12-24',tipo:'festa',nome:'Santa',local:'O Tucano Gastro Bar · São Luís',prod:'Deeper',lineup:['Puka','Blémmes','Cahio'],extra:'Pós-ceia',link:'https://www.instagram.com/vempradeeper/'},
   {data:'2026-12-25',tipo:'festa',nome:'Todo Mundo Odeia o Natal',local:'Espaço J4 · São Luís',prod:'Jordan Salva · JE Prods',lineup:['Open DJ'],extra:'A partir das 7h',link:'https://www.instagram.com/ojordansalva/'},
-  {data:'2027-01-02',tipo:'festa',nome:'BDAY Habibe & Friends',local:'O Tucano Gastro Bar · São Luís',lineup:['Habibe']},
+  {data:'2027-01-02',tipo:'festa',nome:'BDAY Habibe & Friends',local:'O Tucano Gastro Bar · São Luís',lineup:['Habibe','Convidados especiais'],extra:'Aniversário',link:'https://www.instagram.com/djhabibe/'},
   {data:'2027-01-23',tipo:'festa',nome:'Braba Paradise',local:'Cozinha Massari · São Luís',prod:'Braba Prod',lineup:['Tato'],link:'https://www.instagram.com/brabaprod_/'}
 ];
 
