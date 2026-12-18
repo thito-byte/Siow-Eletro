@@ -41,62 +41,22 @@ var EMAIL='sioweletroslz@gmail.com';
      post     -> link do post original no Instagram
    --------------------------------------------------------------------- */
 var MATERIAS=[
-  {id:'black-box-9-anos-line-up',foto:'img/materia-black-box-line-up.jpg',etiqueta:'News',data:'27 nov 2026',
-   titulo:'Black Box divulga line-up de seu aniversário de 9 anos',
-   resumo:'A festa acontece em 12 de dezembro, no Planeta, em Imperatriz, com o colombiano Felipe Gordon como destaque internacional.',
-   lineup:['Felipe Gordon','Mais nomes em breve'],
-   texto:['A @blackboxmsc anunciou as atrações que irão agitar o seu aniversário de 9 anos, marcado para o dia 12 de dezembro no @planeta.msc, em Imperatriz (MA).',
-          'Diretamente da Colômbia, o DJ @felipegordon é o destaque internacional. Enquanto @mvermelho é o representante da cena nacional. Completam o line-up os DJs locais @alphanomusic, @bea.a.santox e @eduardoribeiroalves.',
-          'A baixada vai “pegar fogo”, siow. Bora descer?'],
-   post:'https://www.instagram.com/sioweletroslz/p/DgLvO4ekd_K/'},
-  {id:'sounds-slz-2k26',foto:'img/materia-sounds-slz.jpg',etiqueta:'News',data:'07 nov 2026',
-   titulo:'Segunda edição da Sounds SLZ vem aí',
-   resumo:'A 4Mãos anunciou a Sounds SLZ 2K26 para 7 de dezembro, no Valparaíso Adventure Park — mesmo lugar da primeira edição, que em 2025 levou Vintage Culture.',
-   lineup:['Dubdogz','Syon Trio','Volkoder'],
-   texto:['A @4maos anunciou a segunda edição da festa @soundslz, com data marcada para o dia 7 de dezembro.',
-          'A primeira edição da Sounds SLZ aconteceu em 2025, no Valparaíso Adventure Park, trazendo grandes nomes como Vintage Culture, Vinter, Doozie e JØRD, além de Blemmes e Amanda Tavares.',
-          'Atualização: a festa mudou de local. Antes anunciada no CH Eventos (antigo Terraço 77), a Sounds SLZ 2K26 agora acontece no Valparaíso Adventure Park. O line-up já conta com Dubdogz, Syon Trio, Volkoder e Blémmes.',
-          'Vai ser babado, siooow. Partiu?'],
-   post:'https://www.instagram.com/sioweletroslz/p/DfdQiqokS0r/'},
-  {id:'black-box-9-anos',foto:'img/materia-black-box.jpg',etiqueta:'Evento',data:'17 nov 2026',
-   titulo:'Black Box comemora 9 anos em Imperatriz',
-   texto:['A @blackboxmsc anunciou a data da comemoração dos seus 9 anos: a celebração acontece no dia 12 de dezembro, em Imperatriz, com local ainda não divulgado.',
-          'A Black Box também deixou pistas sobre o line-up, que vai contar com uma atração internacional da Colômbia, dois artistas inéditos, duas estreias e uma curadoria que promete ser imperdível.',
-          'Bora descer pra baixada, siow?'],
-   post:'https://www.instagram.com/sioweletroslz/p/Df3P_Q-GKcp/'},
-  {id:'anna-sands-of-kismet',foto:'img/materia-anna-sands-of-kismet.jpg',etiqueta:'Line-up',data:'10 nov 2026',
-   titulo:'Anna vem para a Sands of Kismet, em Tutóia',
-   texto:['O @reveillon.duna, em parceria com a festa @sandsofkismet, confirmou a @djannaofficial como uma das atrações da programação.',
-          'A DJ Anna se apresenta no dia 28 de dezembro, durante a Sands of Kismet, na Villa Cocar, em Tutóia (MA), na região dos Lençóis Maranhenses.',
-          'Atração do ano, siow? Bora descer pros Lençóis, mermã!'],
-   post:'https://www.instagram.com/sioweletroslz/p/DfkItPZkcnU/'},
-  {id:'syon-trio-sounds-slz',foto:'img/materia-syon-trio.jpg',etiqueta:'Line-up',data:'09 nov 2026',
-   titulo:'Syon Trio confirmado na Sounds SLZ',
-   texto:['A @4maos confirmou o @syontrio como a segunda atração da Sounds SLZ 2K26, marcada para o dia 7 de dezembro.',
-          'O trio é natural de Caxias do Sul (RS) e é formado por Henrique, Gabriel e Liruan. Eles ganharam projeção entre 2020 e 2021 com vídeos no TikTok.',
-          'Hoje o trio comanda o Baile da Syon, sua festa autoral, e recentemente integrou a programação do GP de São Paulo de F1.',
-          'Funk e eletrônica? Tô dentro, siooow!'],
-   post:'https://www.instagram.com/sioweletroslz/p/DfhottSEflA/'},
-  {id:'yokai-5-anos',foto:'img/materia-yokai-5-anos.jpg',etiqueta:'Cena local',data:'25 out 2026',
-   titulo:'Yokai comemora 5 anos com a Momentum Sakura',
-   texto:['A @yokaislzcrew comemorou cinco anos no dia 31 de outubro, com uma edição especial batizada de “Momentum Sakura”, no Sítio da Raposa.',
-          'O line-up trouxe três atrações inéditas: Overtoni, Overleads e Neurosynthesis. Completaram a programação os DJs Critical Nitio, Yudi, Maoru, Luctroon, Iuri Lobão (Lycantropia) e Midriase Dark.',
-          'Som noturno cantando alto na ilha, siow!'],
-   post:'https://www.instagram.com/sioweletroslz/p/De6-3JxkeAu/'},
-  {id:'giu-eternity-2k26',foto:'img/materia-giu-eternity.jpg',etiqueta:'Line-up',data:'27 out 2026',
-   titulo:'GIU está de volta: confirmada na E.T.E.R.N.I.T.Y 2K26',
-   resumo:'A Braba Prod confirmou o retorno de GIU para 5 de dezembro, no Palazzo Eventos, ao lado de Bruno Be.',
-   texto:['Ela voltou, siow! A @brabaprod_ confirmou o grande retorno de GIU à festa E.T.E.R.N.I.T.Y. O evento está marcado para o dia 5 de dezembro, no Palazzo Eventos.',
-          'Em 2026, GIU teve lançamentos pela prestigiada HUB Records, além de fazer um B2B ao lado de Carola no Rock in Rio 2026, reforçando sua força e seu legado para a cena feminina eletrônica no Brasil.',
-          'Vem te embora, GIU, a gente tava com saudade!'],
-   post:'https://www.instagram.com/sioweletroslz/p/DfBDxeNEY6S/'},
-  {id:'reveillon-duna',foto:'img/materia-reveillon-duna.jpg',etiqueta:'Réveillon',data:'12 out 2026',
-   titulo:'Réveillon Duna vai agitar Tutóia',
-   resumo:'De 27 de dezembro a 1º de janeiro, na Villa Cocar, nos Lençóis Maranhenses, com Curol e Mose.',
-   texto:['O @reveillon.duna acontece entre os dias 27 de dezembro de 2026 e 1º de janeiro de 2027, na Villa Cocar, no Arpoador, em Tutóia, na região dos Lençóis Maranhenses.',
-          'A curadoria fica por conta da @aldeiazencamp e da @f3entretenimento, trazendo duas grandes atrações: a incrível Curol e o americano Mose.',
-          'Eletrônica e Lençóis: combinação dos sonhos, siow. Bora?'],
-   post:'https://www.instagram.com/sioweletroslz/p/DeaXnx7EcNb/'}
+  {id:'braba-paradise-2027',foto:'img/materia-braba-paradise.jpg',etiqueta:'News',data:'17 dez 2026',
+   titulo:'Com Tato, Braba abrirá o calendário de 2027 com a “Braba Paradise”',
+   resumo:'O primeiro evento da temporada 2027 da Braba acontece em 23 de janeiro, na Cozinha Massari, com o pernambucano Tato como atração nacional.',
+   lineup:['Tato'],
+   texto:['A @brabaprod_ anunciou o seu primeiro evento de 2027, que abrirá oficialmente sua temporada: a “Braba Paradise”, no dia 23 de janeiro de 2027, na @cozinhamassari.',
+          'O evento contará com a atração nacional @tatomusique, diretamente de Pernambuco.',
+          '2027 tá bem aí, siooow. Vai começar naquele pique!'],
+   post:'https://www.instagram.com/sioweletroslz/p/DhEIkJNmKF9/'},
+  {id:'santa-pos-ceia',foto:'img/materia-santa-puka.jpg',etiqueta:'News',data:'16 dez 2026',
+   titulo:'Com Puka, festa “Santa” agita o pós-ceia no Tucano Gastro Bar',
+   resumo:'No dia 24 de dezembro, a Deeper leva a eletrônica para depois da ceia de Natal, com Puka, Blémmes e Cahio.',
+   lineup:['Puka','Blémmes','Cahio'],
+   texto:['No dia 24 de dezembro, a @vempradeeper promove a festa “Santa”, que promete agitar o pós-ceia de Natal no @otucanogastrobar.',
+          'O evento contará com @puka.aturebrasil como atração nacional, além de @blemmes_ e @cahiomusic como atrações locais.',
+          'Partiu curtir uma eletrônica pós-ceia, siow?'],
+   post:'https://www.instagram.com/sioweletroslz/p/DhBw-FlEaZ7/'}
 ];
 
 /* ---------------------------------------------------------------------
@@ -116,13 +76,6 @@ var MATERIAS=[
    Só data, tipo e nome são obrigatórios.
    --------------------------------------------------------------------- */
 var EVENTOS=[
-  {data:'2026-12-05',tipo:'festa',nome:'E.T.E.R.N.I.T.Y 2K26',local:'Palazzo Eventos · São Luís',prod:'Braba Prod',lineup:['GIU','Bruno Be','Pittelli','Amanda Tavares'],link:'https://www.instagram.com/brabaprod_/'},
-  {data:'2026-12-06',tipo:'after',nome:'After Eternity',local:'Área externa do Palazzo Eventos · São Luís',prod:'Techground',lineup:['Luv+'],extra:'A partir das 7h',link:'https://www.instagram.com/techgroundbr/'},
-  {data:'2026-12-07',tipo:'festa',nome:'Sounds SLZ 2K26',local:'Valparaíso Adventure Park · São Luís',prod:'4Mãos',lineup:['Dubdogz','Syon Trio','Volkoder','Blémmes'],link:'https://www.instagram.com/soundslz/'},
-  {data:'2026-12-08',tipo:'after',nome:'After Sounds'},
-  {data:'2026-12-08',tipo:'after',nome:'After Horizon',link:'https://www.instagram.com/afterhoursslz/'},
-  {data:'2026-12-12',tipo:'festa',nome:'Black Box 9 anos',local:'Planeta · Imperatriz',prod:'Black Box',lineup:['Felipe Gordon','Mais nomes em breve'],link:'https://www.instagram.com/blackboxmsc/'},
-  {data:'2026-12-12',tipo:'festa',nome:'Olympus',local:'Red Club · São Luís',prod:'RD Produções · YN Produções',link:'https://www.instagram.com/redclub_hall/'},
   {data:'2026-12-18',tipo:'festa',nome:'Luau Sessions',local:'Cozinha Massari · São Luís',prod:'Triplice · Piquet Produções',lineup:['Evokings'],link:'https://www.instagram.com/tripliceprod/'},
   {data:'2026-12-19',tipo:'festa',nome:'Connection Beach',prod:'Connection Crew',lineup:['VIKKO','Gildsk','SouL Rider','Overblack','Lago','Diff','Lycantropia','Adryan'],link:'https://www.instagram.com/connectioncreew/'},
   {data:'2026-12-24',tipo:'after',nome:'After Christmas',prod:'Frequency',link:'https://www.instagram.com/frequencyslz/'},
@@ -134,6 +87,10 @@ var EVENTOS=[
   {data:'2026-12-31',tipo:'festa',nome:'Réveillon Charme Atins',local:'Atins · MA',lineup:['DJ Memê','Chemical Surf','Baskhar','Liu','Rooftime','Blémmes'],extra:'Vários dias',link:'https://www.instagram.com/poisbemcheguei_/'},
   {data:'2026-12-31',tipo:'festa',nome:'Réveillon Aurora',lineup:['Blazy','Carola','Thedtry','Ana','Habibe','VIKKO'],extra:'Vários dias',link:'https://www.instagram.com/aurorareveillon/'},
   {data:'2026-12-31',tipo:'festa',nome:'Areal Réveillon',local:'Atins · MA',prod:'Areal',lineup:['Gabss','NoCapz'],extra:'Vários dias',link:'https://www.instagram.com/arealreveillon/'},
+  {data:'2026-12-24',tipo:'festa',nome:'Santa',local:'O Tucano Gastro Bar · São Luís',prod:'Deeper',lineup:['Puka','Blémmes','Cahio'],extra:'Pós-ceia',link:'https://www.instagram.com/vempradeeper/'},
+  {data:'2026-12-25',tipo:'festa',nome:'Todo Mundo Odeia o Natal',local:'Espaço J4 · São Luís',lineup:['Open DJ'],extra:'A partir das 7h'},
+  {data:'2027-01-02',tipo:'festa',nome:'BDAY Habibe & Friends',local:'O Tucano Gastro Bar · São Luís',lineup:['Habibe']},
+  {data:'2027-01-23',tipo:'festa',nome:'Braba Paradise',local:'Cozinha Massari · São Luís',prod:'Braba Prod',lineup:['Tato'],link:'https://www.instagram.com/brabaprod_/'}
 ];
 
 /* ---------------------------------------------------------------------
@@ -219,15 +176,17 @@ window.addEventListener('load', function(){                        // espera a p
   function dataCurta(d){return d.replace(/\s\d{4}$/,'');}
 
   /* monta o HTML de um card. i = posição na lista */
+  var total=Math.min(MATERIAS.length,7);                           // quantas matérias aparecem na grade
   function card(m,i){
-    var tipo=i===0?'big':(i>=5?'wide':'');                         // 1ª = grande, 6ª e 7ª = largas, resto = normal
+    var g=(i===0||total===2);                                      // com só 2 matérias, as duas viram cards grandes lado a lado
+    var tipo=g?'big':(i>=5?'wide':'');                             // 1ª = grande, 6ª e 7ª = largas, resto = normal
     var foto='<div class="thumb"><img src="'+m.foto+'" alt="'+esc(m.titulo)+'" loading="lazy" width="560" height="700"></div>'; // foto do card
-    var top='<div class="top"><span class="chip'+(i===0?' lime':'')+'">'+esc(m.etiqueta)+'</span>'+   // etiqueta (verde no destaque)
-            '<span class="mono">'+esc(i===0?m.data:dataCurta(m.data))+'</span></div>';               // data
+    var top='<div class="top"><span class="chip'+(g?' lime':'')+'">'+esc(m.etiqueta)+'</span>'+   // etiqueta (verde no destaque)
+            '<span class="mono">'+esc(g?m.data:dataCurta(m.data))+'</span></div>';               // data
     var ler='<span class="go">LER MATÉRIA &rarr;</span>';          // chamada no pé do card
     var abre='<a class="card news '+tipo+' reveal-up" href="#'+m.id+'" data-id="'+m.id+'">';          // o card inteiro é clicável
 
-    if(i===0) return abre+foto+top+                                // CARD GRANDE: foto, etiqueta, título, resumo e line-up
+    if(g) return abre+foto+top+                                // CARD GRANDE: foto, etiqueta, título, resumo e line-up
       '<div class="txt-pad"><div><h3>'+esc(m.titulo)+'</h3>'+
       (m.resumo?'<p style="margin-top:16px">'+esc(m.resumo)+'</p>':'')+'</div>'+
       (m.lineup?'<div><span class="mono" style="display:block;margin-bottom:10px">Line-up confirmado</span><div class="lineup">'+
@@ -241,6 +200,7 @@ window.addEventListener('load', function(){                        // espera a p
     return abre+foto+top+'<h3>'+esc(m.titulo)+'</h3>'+ler+'</a>';  // CARD NORMAL: foto, etiqueta e título
   }
 
+  bento.className='bento n'+total;                                 // avisa o CSS quantas matérias tem
   bento.innerHTML=MATERIAS.slice(0,7).map(card).join('');          // coloca as 7 primeiras matérias da lista na grade
 
   /* abre a janela com a matéria completa */

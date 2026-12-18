@@ -177,6 +177,8 @@ section.block{padding:clamp(72px,10vw,120px) 0;border-top:1px solid #1c1c1c}
 /* Card GRANDE (primeira matéria): ocupa 2 colunas e 2 linhas */
 .news.big{grid-column:span 2;grid-row:span 2;padding:14px 14px clamp(22px,3vw,32px);background:#0f0f0f}
 .news.big .thumb{min-height:300px}
+.bento.n2{grid-template-columns:1fr 1fr}                          /* só 2 matérias: dois cards grandes lado a lado */
+.bento.n2 .news.big{grid-column:span 1}
 .news.big .txt-pad{padding:0 clamp(6px,1.5vw,18px);display:flex;flex-direction:column;gap:18px}
 .news.big h3{font-size:clamp(28px,3.4vw,48px);font-weight:800;line-height:1.05;letter-spacing:-.01em;max-width:14ch}
 .news.big p{font-size:17px;max-width:46ch}
@@ -382,6 +384,7 @@ footer{border-top:4px solid var(--lime);padding:56px 0 40px}
 /* Até 620px (celular): tudo em 1 coluna */
 @media (max-width:620px){
   .bento{grid-template-columns:1fr}
+  .bento.n2{grid-template-columns:1fr}
   .news.big,.news.wide{grid-column:span 1;grid-row:span 1}           /* cards grandes viram normais */
   .news.wide{display:flex}                                            /* foto em cima no card largo também */
   .news .thumb,.news:not(.wide) .thumb,.news.wide .thumb{aspect-ratio:4/3;flex:none;min-height:0;height:auto}
