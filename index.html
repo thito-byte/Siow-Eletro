@@ -91,6 +91,17 @@
       <a class="link-more" href="https://www.instagram.com/sioweletroslz" target="_blank" rel="noopener">VER TODAS NO INSTAGRAM &#8599;</a>
     </div>
 
+    <!-- ENTREVISTA ESPECIAL: card grande, acima das matérias -->
+    <a class="ent-card reveal-up" id="entCard" href="#entrevista-braba">
+      <div class="ent-capa"><img src="img/entrevista-braba-capa.jpg" alt="Logo da Braba entre folhagens"></div>
+      <div class="ent-info">
+        <div class="top"><span class="chip lime">Entrevista especial</span></div>
+        <h3>Braba Produções: 5&nbsp;anos de história e uma nova fase</h3>
+        <p>Renan, produtor da Braba, fala de referências, novos artistas, da festa Paradise e dos planos para 2027.</p>
+        <span class="btn">Ler entrevista</span>
+      </div>
+    </a>
+
     <!-- Os cards das matérias são criados aqui pelo script.js (lista MATERIAS) -->
     <div class="bento" id="bento"></div>
   </div>
@@ -220,6 +231,73 @@
       <h3 id="matTit"></h3>                                                                       <!-- título -->
       <div class="mat-texto" id="matTexto"></div>                                                 <!-- texto completo -->
       <div class="mat-acoes"><a class="btn icon" id="matPost" href="#" target="_blank" rel="noopener">Ver post no Instagram &#8599;</a></div>
+    </div>
+  </article>
+</div>
+
+<!-- ================= ENTREVISTA ESPECIAL (tela de leitura) ================= -->
+<div class="ent" id="ent" role="dialog" aria-modal="true" aria-labelledby="entTit" hidden>
+  <div class="ent-barra">
+    <span>Entrevista especial</span>
+    <button type="button" id="entFechar">Voltar ao site &#10005;</button>
+    <i id="entProg"></i>                                                    <!-- barra que mostra o quanto já leu -->
+  </div>
+  <article>
+    <div class="ent-topo">
+      <img src="img/entrevista-braba-topo.jpg" alt="Logo da Braba entre folhagens" width="1264" height="790">
+      <h2 id="entTit">Braba Produções: 5&nbsp;anos de história e uma nova fase</h2>
+      <p>Por Siow Eletro. Leitura de 2 minutos.</p>
+    </div>
+    <div class="ent-corpo">
+      <p class="ent-lead">Em conversa com a Siow Eletro, Renan, produtor da Braba Produções, fala de referências, novos artistas, da festa Paradise e dos planos para 2027.</p>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>Como as viagens influenciam os eventos da Braba?</h3>
+        <span class="quem">Renan</span><p>Consigo viajar uma ou duas vezes por ano, e cada experiência contribui para minha visão como produtor. Tem coisas que vivi fora e quero muito adaptar à nossa realidade, não só em São Luís, mas em todo o Maranhão.</p>
+      </section>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>Dá para esperar formatos e vertentes que a cidade ainda não viu?</h3>
+        <span class="quem">Renan</span><p>Sim! A cena precisa estar em constante movimento. Queremos ir além do formato tradicional de festa, sempre respeitando a identidade da Braba.</p>
+      </section>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>E os artistas que o público ainda está conhecendo?</h3>
+        <span class="quem">Renan</span><p>Faz parte do nosso papel apresentar gente nova. Buja, Giu, Tato, Riascode, Carola, Antdot e Maz não eram conhecidos pelo nosso público quando passaram pelo palco da Braba, e hoje a galera abraçou.</p>
+      </section>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>O que vem por aí em espaços e line-up?</h3>
+        <span class="quem">Renan</span><p>São Luís ainda tem limitações de espaço e horário, mas buscamos alternativas. No line-up, queremos nomes em ascensão, de outros estados e internacionais. Só que a Braba não se resume a isso: é música, conceito, estrutura e conexão com o público.</p>
+      </section>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>O que é a Paradise?</h3>
+        <span class="quem">Renan</span><p>É nosso primeiro projeto de 2027: uma festa mais intimista, leve e tropical, com o artista perto da pista. O nome vem da ideia de liberdade, descontração e boas sensações, no clima das férias.</p>
+      </section>
+      <!-- Serviço da festa (mesmos dados da AGENDA) -->
+      <aside class="ent-festa">
+        <div class="dia"><b>23</b><span>JAN 2027</span></div>
+        <div><h4>Braba Paradise</h4><p>Cozinha Massari, São Luís<br>Com Tato</p></div>
+        <a class="btn icon" href="https://www.instagram.com/brabaprod_/" target="_blank" rel="noopener">Detalhes &#8599;</a>
+      </aside>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>Quais são os planos para 2027?</h3>
+        <span class="quem">Renan</span><p>Manter nossos grandes eventos, investir também em projetos menores, ampliar parcerias e trazer novos talentos e atrações internacionais.</p>
+      </section>
+      <section class="ent-qa">
+        <span class="quem siow">Siow Eletro</span><h3>Depois de cinco anos, o que esperar da Braba?</h3>
+        <span class="quem">Renan</span><p>Uma Braba mais madura, inovadora e pronta para novos desafios. Acreditamos que ainda estamos apenas começando.</p>
+      </section>
+      <section class="ent-qa ent-fim">
+        <span class="quem siow">Siow Eletro</span><h3>Que mensagem você deixa para o público?</h3>
+        <span class="quem">Renan</span>
+        <div>
+          <p>Queremos agradecer à Siow Eletro por esse bate-papo e a todo o público de São Luís que acredita, acompanha e fortalece a música eletrônica na nossa cidade. A Braba não seria o que é hoje sem cada pessoa que esteve presente em nossos eventos e que faz parte dessa história ao longo desses cinco anos.</p>
+          <p style="margin-top:18px">Nosso agradecimento também vai a todos os artistas, produtores, parceiros e profissionais que fazem parte dessa caminhada.</p>
+          <p style="margin-top:18px">Queremos que o público continue acreditando, prestigiando os eventos e dando oportunidade para novas experiências. Muito obrigado por fazerem parte desses cinco anos.</p>
+        </div>
+      </section>
+    </div>
+    <blockquote class="ent-frase"><p>“Isso é só o começo! Nos encontramos na pista.”</p><cite>Renan, Braba Produções</cite></blockquote>
+    <div class="ent-acoes">
+      <button type="button" class="btn" id="entVoltar">Voltar ao site</button>
+      <a class="btn icon" href="https://www.instagram.com/brabaprod_/" target="_blank" rel="noopener">@brabaprod_ &#8599;</a>
     </div>
   </article>
 </div>

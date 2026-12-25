@@ -615,3 +615,34 @@ window.addEventListener('load', function(){                        // espera a p
   var a=document.getElementById('ano');                            // o número do ano no rodapé
   if(a) a.textContent=new Date().getFullYear();                    // troca pelo ano atual
 })();
+
+
+/* ---------------------------------------------------------------------
+   ENTREVISTA ESPECIAL: abre e fecha a tela de leitura
+   --------------------------------------------------------------------- */
+(function(){
+  var tela=document.getElementById('ent'), card=document.getElementById('entCard'),
+      barra=document.getElementById('entProg'), ID='#entrevista-braba';
+  function endereco(h){try{history.replaceState(null,'',h||location.pathname+location.search)}catch(e){}}
+  function progresso(){                                            // enche a barra conforme a leitura
+    var max=tela.scrollHeight-tela.clientHeight;
+    barra.style.transform='scaleX('+(max>0?tela.scrollTop/max:0)+')';
+  }
+  function abrir(){
+    tela.hidden=false; tela.scrollTop=0; progresso();
+    document.body.style.overflow='hidden';
+    document.getElementById('entFechar').focus({preventScroll:true});
+  }
+  function fechar(){
+    if(tela.hidden) return;
+    tela.hidden=true; document.body.style.overflow=''; endereco('');
+    card.focus({preventScroll:true});
+  }
+  card.addEventListener('click',function(e){e.preventDefault();endereco(ID);abrir();});
+  document.getElementById('entFechar').addEventListener('click',fechar);
+  document.getElementById('entVoltar').addEventListener('click',fechar);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar();});
+  tela.addEventListener('scroll',progresso,{passive:true});
+  window.addEventListener('hashchange',function(){if(location.hash===ID)abrir();});
+  if(location.hash===ID) abrir();                                  // link direto da entrevista
+})();
